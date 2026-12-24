@@ -21,7 +21,6 @@ internal sealed class ReferenceSource(ILogger<ReferenceSource> logger, IConfigur
     {
         DefaultRequestHeaders =
         {
-            { "User-Agent", "Soenneker.QuiverQuantitative/1.0 (+https://github.com/soenneker/soenneker.quiverquantitative.runners.openapiclient)" },
             { "Accept", "application/json, application/yaml, text/yaml, */*" }
         },
         Timeout = TimeSpan.FromSeconds(30),
